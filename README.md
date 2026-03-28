@@ -9,7 +9,10 @@ This is a simple calculator built using Python. It performs basic arithmetic ope
 (2)Supports +, -, *, /
 (3)Handles invalid operator
 (4)Prevents division by zero
+(5)Memory support: stores last result for further calculations
+(6)Continuous execution with user-controlled exit
 
 #Progress
 Version1.0: Built basic calculator using functions and conditions
 Version 1.1: Added loop for continuous execution and user-controlled exit
+Version 1.2: Added memory feature, multiple numbers input, and new operators (% , // , **)
