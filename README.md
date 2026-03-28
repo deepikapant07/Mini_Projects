@@ -11,4 +11,5 @@ This is a simple calculator built using Python. It performs basic arithmetic ope
 (4)Prevents division by zero
 
 #Progress
-Day 0: Built basic calculator using functions and conditions
+Version1.0: Built basic calculator using functions and conditions
+Version 1.1: Added loop for continuous execution and user-controlled exit

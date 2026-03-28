@@ -14,7 +14,14 @@ def calculator(a,b):
         
     else:
         return "Invalid operator"
-a=int(input("Enter first number"))
-b=int(input("Enter second number"))    
-x=calculator(a,b)
-print(x)
+while True:
+    a=int(input("Enter first number"))
+    b=int(input("Enter second number"))    
+    x=calculator(a,b)
+    print(x)
+    asking_user=input("Wether you want to continue or not say yes(y) and No(n)")
+    if asking_user.lower() in ['y', 'yes']:
+        continue
+    else:
+        break
+
