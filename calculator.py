@@ -1,5 +1,5 @@
 # Function to calculate result for multiple numbers
-def calculator(numbers, operator):
+def calculate(numbers, operator):
     result = numbers[0]  # Start with first number
     for num in numbers[1:]:
         if operator == '+':
@@ -59,15 +59,15 @@ while True:
     operator = input("Enter operator (+, -, *, /, %, //, **): ")
 
     #4: Perform calculation
-    result = calculator(numbers, operator)
+    result = calculate(numbers, operator)
     print("Result:", result)
 
     # 5: Store result in memory
     last_result = result if isinstance(result, (int, float)) else None
 
     #6: Ask to continue or exit
-    asking_user = input("Do you want to continue? yes(y) / no(n): ")
-    if asking_user.lower() in ['y', 'yes']:
+    user_choice = input("Do you want to continue? yes(y) / no(n): ")
+    if user_choice.lower() in ['y', 'yes']:
         continue
     else:
         break
